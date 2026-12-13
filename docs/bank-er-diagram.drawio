@@ -1,0 +1,78 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="bank-er-diagram" name="Bank ER Diagram">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="Person" value="&lt;b&gt;👤 Person&lt;/b&gt;&lt;hr/&gt;&lt;div align='left'&gt;&lt;b style='color:#d73a49'&gt;PK&lt;/b&gt; Person_Id : INT&lt;br&gt;&#160;&#160;&#160;&#160;First_Name : VARCHAR&lt;br&gt;&#160;&#160;&#160;&#160;Last_Name : VARCHAR&lt;br&gt;&#160;&#160;&#160;&#160;Phone : VARCHAR&lt;br&gt;&#160;&#160;&#160;&#160;Address : VARCHAR&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=8;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="240" height="170" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="Employee" value="&lt;b&gt;👔 Employee&lt;/b&gt;&lt;hr/&gt;&lt;div align='left'&gt;&lt;b style='color:#d73a49'&gt;PK&lt;/b&gt; Emp_Id : INT&lt;br&gt;&lt;b style='color:#0366d6'&gt;FK&lt;/b&gt; Person_Id : INT&lt;br&gt;&lt;b style='color:#0366d6'&gt;FK&lt;/b&gt; BranchRole : VARCHAR&lt;br&gt;&#160;&#160;&#160;&#160;Salary : DECIMAL&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=8;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="320" y="40" width="240" height="150" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="Branch" value="&lt;b&gt;🏢 Branch&lt;/b&gt;&lt;hr/&gt;&lt;div align='left'&gt;&lt;b style='color:#d73a49'&gt;PK&lt;/b&gt; Branch_Id : INT&lt;br&gt;&#160;&#160;&#160;&#160;Branch_Name : VARCHAR&lt;br&gt;&#160;&#160;&#160;&#160;Address : VARCHAR&lt;br&gt;&#160;&#160;&#160;&#160;BranchRole : VARCHAR&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=8;rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="600" y="40" width="240" height="150" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="Customer" value="&lt;b&gt;🧑‍💼 Customer&lt;/b&gt;&lt;hr/&gt;&lt;div align='left'&gt;&lt;b style='color:#d73a49'&gt;PK&lt;/b&gt; Cust_Id : INT&lt;br&gt;&lt;b style='color:#0366d6'&gt;FK&lt;/b&gt; Person_Id : INT&lt;br&gt;&lt;b style='color:#0366d6'&gt;FK&lt;/b&gt; Emp_Id : INT&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=8;rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="320" y="280" width="240" height="130" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="Account" value="&lt;b&gt;💳 Account&lt;/b&gt;&lt;hr/&gt;&lt;div align='left'&gt;&lt;b style='color:#d73a49'&gt;PK&lt;/b&gt; Acc_Num : INT&lt;br&gt;&lt;b style='color:#0366d6'&gt;FK&lt;/b&gt; Cust_Id : INT&lt;br&gt;&lt;b style='color:#0366d6'&gt;FK&lt;/b&gt; BranchRole : VARCHAR&lt;br&gt;&#160;&#160;&#160;&#160;Balance : DECIMAL&lt;br&gt;&#160;&#160;&#160;&#160;Open_Date : DATE&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=8;rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="600" y="280" width="240" height="170" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="Loan" value="&lt;b&gt;🏦 Loan&lt;/b&gt;&lt;hr/&gt;&lt;div align='left'&gt;&lt;b style='color:#d73a49'&gt;PK&lt;/b&gt; Loan_Id : INT&lt;br&gt;&lt;b style='color:#0366d6'&gt;FK&lt;/b&gt; Cust_Id : INT&lt;br&gt;&#160;&#160;&#160;&#160;Principal : DECIMAL&lt;br&gt;&#160;&#160;&#160;&#160;Interest_Rate : DECIMAL&lt;br&gt;&#160;&#160;&#160;&#160;Start_Date : DATE&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=8;rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="320" y="520" width="240" height="170" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="Tranzaction" value="&lt;b&gt;🧾 Tranzaction&lt;/b&gt;&lt;hr/&gt;&lt;div align='left'&gt;&lt;b style='color:#d73a49'&gt;PK&lt;/b&gt; Tranz_Id : INT&lt;br&gt;&lt;b style='color:#0366d6'&gt;FK&lt;/b&gt; Acc_Num : INT&lt;br&gt;&#160;&#160;&#160;&#160;Amount : DECIMAL&lt;br&gt;&#160;&#160;&#160;&#160;Tranz_Time : DATETIME&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=8;rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="600" y="520" width="240" height="150" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="Transfer" value="&lt;b&gt;🔄 Transfer&lt;/b&gt;&lt;hr/&gt;&lt;div align='left'&gt;&lt;b style='color:#d73a49'&gt;PK&lt;/b&gt; Transfer_Id : INT&lt;br&gt;&lt;b style='color:#0366d6'&gt;FK&lt;/b&gt; FromAcc_Num : INT&lt;br&gt;&lt;b style='color:#0366d6'&gt;FK&lt;/b&gt; ToAcc_Num : INT&lt;br&gt;&#160;&#160;&#160;&#160;Amount : DECIMAL&lt;br&gt;&#160;&#160;&#160;&#160;Transfer_Time : DATETIME&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=8;rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="880" y="520" width="240" height="170" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="LoanPayment" value="&lt;b&gt;📅 LoanPayment&lt;/b&gt;&lt;hr/&gt;&lt;div align='left'&gt;&lt;b style='color:#d73a49'&gt;PK&lt;/b&gt; Payment_Id : INT&lt;br&gt;&lt;b style='color:#0366d6'&gt;FK&lt;/b&gt; Loan_Id : INT&lt;br&gt;&#160;&#160;&#160;&#160;Amount : DECIMAL&lt;br&gt;&#160;&#160;&#160;&#160;Payment_Date : DATE&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=8;rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="320" y="760" width="240" height="150" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" value="is a" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;startArrow=ERmandOne;endArrow=ERzeroToOne;rounded=0;strokeColor=#82b366;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Person" target="Employee">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="is a" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;startArrow=ERmandOne;endArrow=ERzeroToOne;rounded=0;strokeColor=#82b366;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Person" target="Customer">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="employs" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;rounded=0;strokeColor=#6c8ebf;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Branch" target="Employee">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="hosts" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;rounded=0;strokeColor=#6c8ebf;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Branch" target="Account">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="manages" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;rounded=0;strokeColor=#d79b00;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Employee" target="Customer">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="owns" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;rounded=0;strokeColor=#9673a6;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Customer" target="Account">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="takes" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;rounded=0;strokeColor=#9673a6;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Customer" target="Loan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="records" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;rounded=0;strokeColor=#6c8ebf;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Account" target="Tranzaction">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e9" value="may be" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;startArrow=ERmandOne;endArrow=ERzeroToOne;rounded=0;strokeColor=#d6b656;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Tranzaction" target="Transfer">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" value="repaid by" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;startArrow=ERmandOne;endArrow=ERzeroToMany;rounded=0;strokeColor=#b85450;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Loan" target="LoanPayment">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
