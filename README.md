@@ -29,12 +29,12 @@ A relational database that models a retail bank: branches, employees, customers,
 
 Designed for **Microsoft SQL Server**, normalized to **3NF**, with full referential integrity and atomic money transfers.
 
----
-## relationships and cardinality
+
+##🗺️ relationships and cardinality
 
 | Relationship        | Cardinality| Explanation 
-|                     |            |
-|'Person – Employee ' |  1 : 0..1  |A person may be an employee.                      |
+| :---                | :---       | :---                                              |
+|'Person – Employee ' |  1 : 0..1  |A person may be an employee.                       |
 | 'Person – Customer' | 1 : 0..1   |A person may be a customer.                        |
 | `Branch – Employee` |1 : Many    |One branch can have many employees.                |
 |`Employee – Customer`|1 : Many    |One employee can serve many customers.             |
