@@ -31,20 +31,20 @@ Designed for **Microsoft SQL Server**, normalized to **3NF**, with full referent
 
 ---
 ## relationships and cardinality
-| 
-Relationship          | Cardinality | Explanation
-|  :--- | :---        |
-|'Person – Employee ' |  1 : 0..1   |A person may be an employee.
-| 'Person – Customer' | 1 : 0..1   |A person may be a customer.
-| `Branch – Employee` |1 : Many    |One branch can have many employees.
-|`Employee – Customer`|1 : Many    |One employee can serve many customers.
-|`Customer – Account` |1 : Many    |One customer can own multiple accounts.
-| `Branch – Account`  | 1 : Many   |One branch can manage multiple accounts.
-|`Account–Transaction`| 1 : Many   |An account can send or receive many transfers.
-| `Account – Transfer`| 1 : Many   |An account can send or receive many transfers.
-| `Customer – Loan`   |1 : Many    |One customer can borrow multiple loans.
-| `Account – Loan`    |1 : Many    |One account can be associated with multiple loans.
-|`Loan – LoanPayment` | 1 : Many   |One loan can have multiple payments.
+
+| Relationship        | Cardinality| Explanation 
+|                     |            |
+|'Person – Employee ' |  1 : 0..1  |A person may be an employee.                      |
+| 'Person – Customer' | 1 : 0..1   |A person may be a customer.                        |
+| `Branch – Employee` |1 : Many    |One branch can have many employees.                |
+|`Employee – Customer`|1 : Many    |One employee can serve many customers.             |
+|`Customer – Account` |1 : Many    |One customer can own multiple accounts.            |
+| `Branch – Account`  | 1 : Many   |One branch can manage multiple accounts.           |
+|`Account–Transaction`| 1 : Many   |An account can send or receive many transfers.     |
+| `Account – Transfer`| 1 : Many   |An account can send or receive many transfers.     |
+| `Customer – Loan`   |1 : Many    |One customer can borrow multiple loans.            |
+| `Account – Loan`    |1 : Many    |One account can be associated with multiple loans. |
+|`Loan –Loan Payment` | 1 : Many   |One loan can have multiple payments.               |
 
 
 ## 🗺️ ER Diagram
