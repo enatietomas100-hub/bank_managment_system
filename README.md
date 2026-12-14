@@ -54,16 +54,11 @@ Designed for **Microsoft SQL Server**, normalized to **3NF**, with full referent
 </p>
 
 > Editable source: [`docs/bank-er-diagram.drawio`](./docs/bank-er-diagram.drawio)
-🏦 Bank Management System
-📊 Entity Relationship Diagram (ERD)
-
-The following diagram illustrates the database structure and relationships of the Bank Management System.
-
 <p align="center">
-<img src="docs/bank-er-diagram.png" alt="Bank Management System ER Diagram" width="100%">
+  <img src="./docs/bank-er-diagram.png"
+       alt="Bank ER Diagram"
+       width="100%">
 </p>
-
-View Editable ER Diagram
 ---
 
 ## 🗄️ Tables
