@@ -54,10 +54,6 @@ Designed for **Microsoft SQL Server**, normalized to **3NF**, with full referent
 </p>
 
 > Editable source: [`docs/bank-er-diagram.drawio`](./docs/bank-er-diagram.drawio)
-<p align="center">
-  <img src="./docs/bank-er-diagram.png"
-       alt="Bank ER Diagram"
-       width="100%">
 </p>
 ---
 
