@@ -1,3 +1,6 @@
+/*project wrok on bank manegment system samplle
+*/
+
 CREATE DATABASE Bank_Management_System;
 USE Bank_Management_System;
 -- 1. BRANCH
